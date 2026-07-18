@@ -1,0 +1,4 @@
+## Project Overview
+### *The workflow utilizes the classic Energy Efficiency Dataset (ENB2012) to understand how architectural choices impact energy consumption. The pipeline includes:  Data Diagnostics: Ingesting and profiling structural metrics with zero missing values.  Exploratory Data Analysis: Mapping multi-variable correlations between geometry and thermal performance.  Feature Engineering: Expanding features into higher-order polynomial terms to capture non-linear thermodynamic behaviors.*
+
+### *Model Evaluation: Training multi-output regressors and evaluating them using $R^2$ and RMSE.## Dataset FeaturesThe dataset (ENB2012_data_2.xlsx) contains 768 design profiles across 8 independent features and 2 target variables:  X1 Relative Compactness | X2 Surface Area | X3 Wall Area | X4 Roof AreaX5 Overall Height | X6 Orientation | X7 Glazing Area | X8 Glazing DistributionY1 Heating Load (Target) | Y2 Cooling Load (Target)*
